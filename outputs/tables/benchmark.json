@@ -1,0 +1,75 @@
+{
+  "data_scaling": [
+    {
+      "cores": 8,
+      "years": 1,
+      "rows": 26694413,
+      "seconds": 8.1,
+      "rows_per_sec": 3308052
+    },
+    {
+      "cores": 8,
+      "years": 2,
+      "rows": 53556587,
+      "seconds": 11.6,
+      "rows_per_sec": 4635287
+    },
+    {
+      "cores": 8,
+      "years": 4,
+      "rows": 93825010,
+      "seconds": 13.8,
+      "rows_per_sec": 6796794
+    },
+    {
+      "cores": 8,
+      "years": 8,
+      "rows": 133244288,
+      "seconds": 15.5,
+      "rows_per_sec": 8598165
+    },
+    {
+      "cores": 8,
+      "years": 11,
+      "rows": 137363218,
+      "seconds": 16.2,
+      "rows_per_sec": 8496304,
+      "speedup": 2.83
+    }
+  ],
+  "core_scaling": [
+    {
+      "cores": 1,
+      "years": 11,
+      "rows": 137363218,
+      "seconds": 45.9,
+      "rows_per_sec": 2992686,
+      "speedup": 1.0
+    },
+    {
+      "cores": 2,
+      "years": 11,
+      "rows": 137363218,
+      "seconds": 29.0,
+      "rows_per_sec": 4735476,
+      "speedup": 1.58
+    },
+    {
+      "cores": 4,
+      "years": 11,
+      "rows": 137363218,
+      "seconds": 19.7,
+      "rows_per_sec": 6964396,
+      "speedup": 2.33
+    },
+    {
+      "cores": 8,
+      "years": 11,
+      "rows": 137363218,
+      "seconds": 16.2,
+      "rows_per_sec": 8496304,
+      "speedup": 2.83
+    }
+  ],
+  "machine": "Windows laptop, 8 logical cores, 24 GB RAM, Spark 3.5.5 local mode"
+}

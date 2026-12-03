@@ -1,0 +1,47 @@
+feature,importance,label
+aqi,0.4945309038605953,AQI today
+aqi_mean30,0.036197370648306845,30-day mean AQI
+wxT_wind_speed_10m_mean,0.035322824693084544,Wind speed (target day)
+PM25,0.03087136011178633,PM2.5 today
+wx0_precipitation_sum,0.028501306852081527,today: precipitation_sum
+wxT_wind_speed_10m_max,0.028101975181601475,Max wind (target day)
+wxT_precipitation_sum,0.027166911759704957,Rain (target day)
+wx0_wd_sin,0.018237213511368408,today: wd_sin
+aqi_mean7,0.017137554638826158,7-day mean AQI
+aqi_lag1,0.014823142981297536,AQI yesterday
+trend1,0.01459131964085791,AQI change since yesterday
+wx0_temperature_2m_mean,0.014386418171843926,today: temperature_2m_mean
+doy_sin,0.013831831749163359,Season (sin day-of-year)
+aqi_lag6,0.01347447519040275,AQI 6 days ago
+wxT_wd_sin,0.01267464683037754,target: wd_sin
+PM10,0.012413635582642368,PM10 today
+O3,0.01077353129546172,O3 today
+NO2,0.01068909765945089,NO2 today
+wx0_wind_speed_10m_mean,0.010535876015697112,today: wind_speed_10m_mean
+wx0_shortwave_radiation_sum,0.009449829337092918,today: shortwave_radiation_sum
+wx0_surface_pressure_mean,0.00944382067746804,today: surface_pressure_mean
+aqi_std7,0.009273907124461096,7-day AQI variability
+wxT_temperature_2m_mean,0.009257845273558841,Temperature (target day)
+CO,0.009009780908254807,CO today
+wx0_wd_cos,0.008912058774647692,today: wd_cos
+wxT_wd_cos,0.008833270502434567,target: wd_cos
+doy_cos,0.008765679884013404,Season (cos day-of-year)
+wxT_relative_humidity_2m_mean,0.008715759565144409,Humidity (target day)
+wx0_relative_humidity_2m_mean,0.008710128965769498,today: relative_humidity_2m_mean
+diwali_window,0.00857442421302196,Diwali window
+wxT_shortwave_radiation_sum,0.008339563737982867,Sunshine (target day)
+aqi_max7,0.008191299650418822,7-day max AQI
+wx0_wind_speed_10m_max,0.007755247268487334,today: wind_speed_10m_max
+wxT_surface_pressure_mean,0.007535539255597813,Pressure (target day)
+aqi_lag2,0.007430194296192919,AQI 2 days ago
+city=Ahmedabad,0.006867222757926264,city=Ahmedabad
+city=Delhi,0.004395921626341122,city=Delhi
+dow,0.0024175957355040537,dow
+city=Patna,0.0011642251227305669,city=Patna
+city=Chennai,0.0009090506595339646,city=Chennai
+city=Pune,0.0005884961641739278,city=Pune
+city=Hyderabad,0.0005149194108754273,city=Hyderabad
+city=Lucknow,0.00033673389182521896,city=Lucknow
+city=Kolkata,0.0003311163554494704,city=Kolkata
+city=Bengaluru,1.4972466542216352e-05,city=Bengaluru
+city=Mumbai,0.0,city=Mumbai

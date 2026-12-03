@@ -1,0 +1,24 @@
+.env
+.env.*
+*.key
+*.token
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+
+# Local datasets and generated Spark state
+/data/raw/
+/data/processed/
+/data/runtime/
+/data/development_artifacts/
+
+# Temporary Windows and Office files
+Thumbs.db
+~$*
+*.tmp

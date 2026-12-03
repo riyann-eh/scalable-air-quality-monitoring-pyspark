@@ -1,0 +1,102 @@
+{
+  "alert_evaluation_test_2024_2025": {
+    "n_forecasts": 7300,
+    "n_poor_days": 783,
+    "n_onsets": 179,
+    "threshold": 184,
+    "Persistence (AQI>=201)": {
+      "hit_rate": 0.7713920817369093,
+      "false_alarm_ratio": 0.22762148337595908,
+      "onset_capture": 0.0
+    },
+    "Persistence (AQI>=184)": {
+      "hit_rate": 0.8492975734355045,
+      "false_alarm_ratio": 0.3130165289256198,
+      "onset_capture": 0.3407821229050279
+    },
+    "GBT (forecast>=201)": {
+      "hit_rate": 0.8084291187739464,
+      "false_alarm_ratio": 0.2252141982864137,
+      "onset_capture": 0.35195530726256985
+    },
+    "GBT early-warning (forecast>=184)": {
+      "hit_rate": 0.9029374201787995,
+      "false_alarm_ratio": 0.3260247855100095,
+      "onset_capture": 0.6089385474860335
+    }
+  },
+  "grap_stage_exact_match": 0.938,
+  "streaming_demo": {
+    "input_files": 336,
+    "input_rows": 155967,
+    "micro_batches": 14,
+    "total_batch_seconds": 256.2,
+    "rows_per_second": 609.0,
+    "station_windows_emitted": 147589,
+    "stations": 509,
+    "alert_windows": 33247
+  },
+  "cams_check_2025": {
+    "raw": {
+      "r": 0.69,
+      "MAE": 50.6,
+      "poor_recall": 0.583
+    },
+    "calibrated": {
+      "r": 0.73,
+      "MAE": 37.8,
+      "poor_recall": 0.709
+    },
+    "n_city_days": 3650
+  },
+  "live_bulletin_nov2026": {
+    "01 Nov": {
+      "Delhi": 232.0,
+      "Patna": 98.0,
+      "Ahmedabad": 70.0,
+      "Bengaluru": 69.0,
+      "Hyderabad": 63.0,
+      "Lucknow": 62.0,
+      "Pune": 58.0,
+      "Kolkata": 57.0,
+      "Mumbai": 56.0,
+      "Chennai": 43.0
+    },
+    "02 Nov": {
+      "Delhi": 298.0,
+      "Patna": 94.0,
+      "Ahmedabad": 84.0,
+      "Bengaluru": 72.0,
+      "Hyderabad": 67.0,
+      "Lucknow": 131.0,
+      "Pune": 57.0,
+      "Kolkata": 72.0,
+      "Mumbai": 50.0,
+      "Chennai": 30.0
+    },
+    "03 Nov": {
+      "Delhi": 308.0,
+      "Patna": 112.0,
+      "Ahmedabad": 82.0,
+      "Bengaluru": 66.0,
+      "Hyderabad": 60.0,
+      "Lucknow": 120.0,
+      "Pune": 68.0,
+      "Kolkata": 100.0,
+      "Mumbai": 61.0,
+      "Chennai": 47.0
+    },
+    "04 Nov": {
+      "Delhi": 309.0,
+      "Patna": 189.0,
+      "Ahmedabad": 94.0,
+      "Bengaluru": 57.0,
+      "Hyderabad": 51.0,
+      "Lucknow": 135.0,
+      "Pune": 78.0,
+      "Kolkata": 114.0,
+      "Mumbai": 72.0,
+      "Chennai": 50.0
+    }
+  }
+}

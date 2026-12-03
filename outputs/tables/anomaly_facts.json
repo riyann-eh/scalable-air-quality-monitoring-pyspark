@@ -1,0 +1,40 @@
+{
+  "spike_days_total_all_cities": 4317,
+  "cities_with_spikes": 240,
+  "spike_share_oct_nov_pct": 44.0,
+  "longest_episodes": [
+    [
+      "Delhi",
+      "2015-10-31",
+      "2016-03-04",
+      126
+    ],
+    [
+      "Delhi",
+      "2016-10-06",
+      "2017-01-26",
+      113
+    ],
+    [
+      "Delhi",
+      "2023-10-20",
+      "2024-01-31",
+      104
+    ],
+    [
+      "Delhi",
+      "2018-10-13",
+      "2019-01-21",
+      101
+    ],
+    [
+      "Lucknow",
+      "2016-10-23",
+      "2017-01-26",
+      96
+    ]
+  ],
+  "delhi_p_bad_given_bad": 0.885,
+  "delhi_p_bad_base": 0.523,
+  "top_hotspot": "Mundka, Delhi - DPCC (Delhi): +47"
+}

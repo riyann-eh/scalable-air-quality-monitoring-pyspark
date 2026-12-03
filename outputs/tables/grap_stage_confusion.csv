@@ -1,0 +1,6 @@
+stage_obs,No alert,Stage I - Watch,Stage II - Warning,Stage III - Alert
+No alert,6333,181,5,2
+Stage I - Watch,147,363,41,0
+Stage II - Warning,5,34,137,25
+Stage III - Alert,0,0,7,16
+Stage IV - Emergency,0,0,1,3

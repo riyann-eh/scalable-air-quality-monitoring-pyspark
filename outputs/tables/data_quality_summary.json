@@ -1,0 +1,16 @@
+{
+  "xkdr_rows_raw_2015_2026": 191810462,
+  "vonter_rows_raw_15min_2025": 18838322,
+  "R1_rows_cpcb_7_pollutants_hourly": 138123667,
+  "R2_after_null_negative_zero": 138123667,
+  "R3_after_implausible": 138123667,
+  "R4_after_dedup": 138123667,
+  "R5_flatline_rows_removed": 760449,
+  "final_clean_rows": 137363218,
+  "final_stations": 565,
+  "final_cities": 289,
+  "final_states": 34,
+  "date_min": "2015-01-01 00:00:00",
+  "date_max": "2025-12-31 23:00:00",
+  "runtime_sec": 885.7
+}

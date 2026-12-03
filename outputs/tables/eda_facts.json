@@ -1,0 +1,41 @@
+{
+  "stations_2015": 30,
+  "stations_2025": 549,
+  "delhi_poor_or_worse_pct_2023_2025": 45.5,
+  "bengaluru_good_sat_pct_2023_2025": 85.1,
+  "delhi_nov_vs_aug_ratio": 3.5,
+  "matched_stations_2019_2025": 117,
+  "national_matched_pm25_2019": 75.8,
+  "national_matched_pm25_2025": 64.0,
+  "national_matched_pct_chg": -15.6,
+  "lockdown_pm25_pct": -42.2,
+  "lockdown_no2_pct": -45.9,
+  "lockdown_matched_stations": 133,
+  "delhi_diwali_post_vs_pre_pct_mean": 66.1,
+  "top5_stations_2025": [
+    [
+      "Delhi",
+      129.0
+    ],
+    [
+      "Delhi",
+      125.9
+    ],
+    [
+      "Gurugram",
+      124.2
+    ],
+    [
+      "Delhi",
+      124.1
+    ],
+    [
+      "Gurugram",
+      122.4
+    ]
+  ],
+  "stations_on_map_2025": 460,
+  "stations_2025_above_naaqs_40": 248,
+  "stations_2025_above_who_5": 460,
+  "national_poor_or_worse_pct_2025": 8.0
+}

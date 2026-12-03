@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AirWatch India · Scalable air-quality monitoring &amp; early warning</title>
+<style>
+:root{--bg:#070b14;--tx:#e8ecf4;--mu:#8a96ad;--bd:rgba(255,255,255,.09);--cd:rgba(255,255,255,.04);--g:#22c55e;--l:#84cc16;--y:#facc15;--o:#fb923c;--r:#ef4444;--m:#9f1239;--ac:linear-gradient(90deg,#22c55e,#facc15 40%,#fb923c 70%,#ef4444)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 "Segoe UI",Inter,system-ui,-apple-system,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60vw 40vw at 85% -5%,rgba(239,68,68,.16),transparent),radial-gradient(50vw 40vw at 0% 30%,rgba(34,197,94,.10),transparent),radial-gradient(50vw 40vw at 100% 80%,rgba(250,204,21,.07),transparent)}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;padding:12px 4vw;background:rgba(7,11,20,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav b{font-size:18px;letter-spacing:.3px;margin-right:auto}nav b i{font-style:normal;background:var(--ac);-webkit-background-clip:text;color:transparent}
+nav a{color:var(--mu);text-decoration:none;font-size:13.5px;padding:6px 11px;border-radius:99px;transition:.2s}nav a:hover{color:#fff;background:var(--cd)}
+@media(max-width:900px){nav a{display:none}}
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:8vh 6vw 6vh}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--bd);background:var(--cd);padding:6px 14px;border-radius:99px;font-size:13px;color:var(--mu);width:fit-content}
+.pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 0 var(--g);animation:pu 2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px transparent}}
+h1{font-size:clamp(40px,7.4vw,98px);line-height:1.02;letter-spacing:-2.5px;margin:22px 0 18px;max-width:15ch;font-weight:800}
+h1 span,.gt{background:var(--ac);-webkit-background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2vw,22px);color:#b7c1d6;max-width:60ch}.sub{color:var(--mu);font-size:13px;margin-top:22px;max-width:70ch}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:12px;font-weight:600;text-decoration:none;color:#06101c;background:var(--ac);transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(250,204,21,.25)}
+.btn.o{background:var(--cd);color:var(--tx);border:1px solid var(--bd)}
+.bar{height:5px;background:var(--ac)}
+section{padding:11vh 6vw 2vh;max-width:1360px;margin:auto}
+.ey{font-size:12.5px;letter-spacing:3px;text-transform:uppercase;color:var(--y);font-weight:700}
+h2{font-size:clamp(28px,4.4vw,52px);line-height:1.08;letter-spacing:-1.2px;margin:10px 0 12px;max-width:20ch}
+.ld{color:var(--mu);max-width:64ch;margin-bottom:34px;font-size:17px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:34px;padding:0 6vw;max-width:1360px;margin-inline:auto;position:relative}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:20px;padding:22px;backdrop-filter:blur(8px);transition:.3s}.card:hover{border-color:rgba(255,255,255,.2);transform:translateY(-3px)}
+.kp .card .n{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-1px;background:var(--ac);-webkit-background-clip:text;color:transparent;white-space:nowrap}
+@media(min-width:1250px){.kp{grid-template-columns:repeat(7,1fr)}}.kp .card .n{font-size:clamp(24px,2.4vw,34px)}.gr{background:linear-gradient(90deg,#fb923c,#ef4444);-webkit-background-clip:text;color:transparent}
+.kp small{display:block;color:var(--mu);font-size:13px;line-height:1.35;margin-top:4px}.kp b{font-size:14px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:18px}@media(max-width:520px){.g2{grid-template-columns:1fr}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tb{border:1px solid var(--bd);background:var(--cd);color:var(--mu);padding:6px 14px;border-radius:99px;cursor:pointer;font-size:13px;transition:.2s}.tb.on{color:#06101c;background:#fff;border-color:#fff;font-weight:600}
+.cav{font-size:12.5px;color:var(--mu);border-left:3px solid var(--o);padding:2px 0 2px 12px;margin-top:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tile{border-radius:18px;padding:18px;border:1px solid var(--bd);position:relative;overflow:hidden;background:var(--cd)}
+.tile:before{content:"";position:absolute;inset:0;background:var(--c);opacity:.14}.tile>*{position:relative}
+.tile .v{font-size:44px;font-weight:800;letter-spacing:-2px;color:var(--c);line-height:1.05;margin-top:6px}.tile .c{font-size:13px;color:var(--c);font-weight:600}
+.tile.top{box-shadow:0 0 0 1px var(--c),0 0 40px -6px var(--c)}
+#mapc{width:100%;aspect-ratio:1;border-radius:16px;background:radial-gradient(circle at 40% 40%,#0d1424,#070b14);display:block}
+.lg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mu);margin-top:10px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.row{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;font-size:13.5px;margin:9px 0}.row div:first-child{color:#c6cfe0}
+.tr{height:12px;background:rgba(255,255,255,.07);border-radius:9px;overflow:hidden}.tr i{display:block;height:100%;border-radius:9px;background:var(--c,var(--ac));width:0;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.hm{display:grid;grid-template-columns:96px repeat(12,1fr);gap:4px;font-size:12px}.hm div{padding:9px 0;text-align:center;border-radius:8px;color:#06101c;font-weight:700}.hm .h{color:var(--mu);background:none;font-weight:500}.hm .cl{text-align:left;color:#d6deee;background:none;padding-left:4px}
+.st{display:flex;gap:30px;flex-wrap:wrap;margin:6px 0 16px}.st b{font-size:40px;letter-spacing:-1.5px;display:block;line-height:1.1}.st span{font-size:13px;color:var(--mu)}
+svg text{fill:#8a96ad;font-size:11px;font-family:inherit}.ln{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.6s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.chip{cursor:pointer;display:inline-flex;gap:6px;align-items:center;border:1px solid var(--bd);border-radius:99px;padding:4px 11px;font-size:12.5px;margin:0 6px 6px 0;color:var(--mu);user-select:none}.chip i{width:9px;height:9px;border-radius:50%;background:var(--c)}.chip.off{opacity:.35}
+.vb{display:flex;align-items:flex-end;gap:10px;height:210px;padding-top:10px}.vb div{flex:1;text-align:center;font-size:12px;color:var(--mu);display:flex;flex-direction:column;justify-content:flex-end;height:100%}.vb i{display:block;border-radius:8px 8px 0 0;transition:height 1.2s cubic-bezier(.2,.8,.2,1);height:0}.vb b{color:var(--tx);font-size:13px}
+.big{background:linear-gradient(135deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border-radius:26px;padding:clamp(20px,3vw,40px)}
+input[type=range]{width:100%;accent-color:#facc15;height:30px}
+.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin-top:22px;text-align:center}
+.rg svg{width:150px;height:150px;transform:rotate(-90deg)}.rg circle{fill:none;stroke-width:11;stroke-linecap:round}.rg .bg{stroke:rgba(255,255,255,.08)}.rg .fg{transition:stroke-dashoffset .5s}
+.rg .rv{position:relative}.rg .rv b{position:absolute;left:0;right:0;top:48px;font-size:32px;font-weight:800;letter-spacing:-1px}.rg span{color:var(--mu);font-size:13px;display:block;margin-top:4px}
+.tv{font-size:62px;font-weight:800;letter-spacing:-3px;line-height:1}
+.cc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.cc .card h4{color:var(--o);margin-bottom:6px;font-size:15px}.cc p{color:var(--mu);font-size:14px}
+footer{margin-top:12vh;border-top:1px solid var(--bd);padding:36px 6vw;color:var(--mu);font-size:13px;line-height:1.8}footer b{color:var(--tx)}
+.rvl{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}.rvl.in{opacity:1;transform:none}
+</style></head><body>
+<nav><b>Air<i>Watch</i> India</b><a href="#live">Live</a><a href="#map">Map</a><a href="#seasons">Seasons</a><a href="#trends">Trends</a><a href="#forecast">Early warning</a><a href="#pipeline">Pipeline</a><a href="#caveats">Honest caveats</a></nav>
+<header class="hero"><canvas id="fx"></canvas>
+<div class="pill">PySpark · CPCB National AQI · Spark MLlib · Structured Streaming</div>
+<h1>India's air, <span>137 million readings</span> deep.</h1>
+<p class="lede">From raw sensor noise to a warning you can act on — one day before the smog arrives.</p>
+<div class="cta"><a class="btn" href="#forecast">Try the early-warning explorer</a><a class="btn o" href="#map">See how India breathed in 2025</a></div>
+<p class="sub">Scalable Air-Quality Monitoring and Early Warning for Urban India using PySpark · 1 Jan 2015 – 31 Dec 2025 · 10 focus cities · School of Engineering, Chanakya University</p></header>
+<div class="bar"></div>
+<div class="kp" id="kp"></div>
+
+<section id="live"><div class="ey">Latest bulletin</div><h2>The air, right now. <span class="gr">Delhi is not okay.</span></h2><p class="ld">A four-day November 2026 snapshot of ten cities, coloured by the official CPCB category scale.</p>
+<div class="tabs" id="dt"></div><div class="tiles" id="tiles"></div>
+<p class="cav">Model estimate, not regulatory AQI — Copernicus CAMS output calibrated against CPCB overlap data (2025 test MAE 50.6 → 37.8 AQI points).</p></section>
+
+<section id="map"><div class="ey">The national picture</div><h2>460 stations. One country, glowing.</h2><p class="ld">Every dot is a CPCB monitoring station, sized and coloured by its 2025 mean PM2.5. The Indo-Gangetic Plain lights up like a warning flare.</p>
+<div class="g2"><div class="card"><canvas id="mapc" width="760" height="760"></canvas><div class="lg" id="mlg"></div></div>
+<div class="card"><div class="st"><div><b class="gt" id="s1"></b><span>stations above India's 40 µg/m³ annual PM2.5 standard</span></div><div><b id="s2"></b><span>stations with 2025 PM2.5 data</span></div></div>
+<h3 style="font-size:16px;margin-bottom:6px">Persistent hotspots, 2024–25</h3><p style="color:var(--mu);font-size:13px;margin-bottom:8px">Average AQI points above the station's own city mean.</p><div id="hot"></div></div></div></section>
+
+<section id="seasons"><div class="ey">The seasonal fingerprint</div><h2>Every city has a smog season.</h2><p class="ld">Mean AQI by month, 2015–2025. Delhi's November runs <b style="color:var(--tx)">3.5×</b> worse than its August; Bengaluru barely changes colour all year.</p>
+<div class="card"><div class="hm" id="hm" style="overflow-x:auto"></div><div class="lg" id="hlg"></div></div></section>
+
+<section id="trends"><div class="ey">Is it getting better?</div><h2>Yes — but <span class="gt">not equally.</span></h2><p class="ld">To keep it fair, trends use only stations that reported in both endpoint years, so network expansion can't fake an improvement.</p>
+<div class="g2"><div class="card"><h3 style="font-size:17px">Matched-station PM2.5 (µg/m³)</h3><div class="st" style="margin:10px 0"><div><b class="gt" id="t1"></b><span id="t1s"></span></div><div><b id="t2"></b><span>Delhi, 2019→2025</span></div></div><div id="chips"></div><svg id="tl" viewBox="0 0 640 290" style="width:100%"></svg></div>
+<div class="card"><h3 style="font-size:17px">2020 lockdown vs same 2019 window</h3><p style="color:var(--mu);font-size:13px;margin:4px 0 14px">Change in concentration, matched stations.</p><div class="tabs" id="lt"></div><div id="lk"></div><p class="cav">Descriptive comparison, not a causal estimate — weather and regional transport also matter.</p></div></div>
+<div class="card" style="margin-top:18px"><h3 style="font-size:17px">The Diwali spike in Delhi</h3><p style="color:var(--mu);font-size:13px;margin:4px 0 12px">Daily PM2.5 around Diwali (day 0). On average, the week after is <b style="color:var(--r)" id="dwp"></b> worse than the week before.</p><div class="tabs" id="dwt"></div><svg id="dw" viewBox="0 0 1000 280" style="width:100%"></svg></div></section>
+
+<section id="forecast"><div class="ey">Forecast &amp; early warning</div><h2>Warned a day early. <span class="gt">You set the trigger.</span></h2><p class="ld">A Spark MLlib gradient-boosted-tree model forecasts tomorrow's AQI from air-quality history, weather and calendar. Trained on 2015–22, tuned on 2023, tested only on unseen 2024–25.</p>
+<div class="g2"><div class="card"><h3 style="font-size:17px">Forecast error, held-out test (RMSE, lower = better)</h3><div class="vb" id="vb"></div><div class="lg"><span><i style="background:#64748b"></i>Persistence ("tomorrow = today")</span><span><i style="background:#facc15"></i>GBT forecast</span></div><p class="cav" style="border-color:var(--g)">1-day GBT: RMSE <span id="m1"></span> · MAE <span id="m2"></span> · R² <span id="m3"></span></p></div>
+<div class="card"><h3 style="font-size:17px">What the model pays attention to</h3><div id="fi" style="margin-top:12px"></div></div></div>
+<div class="big card" style="margin-top:18px"><div class="ey" style="color:var(--g)">Interactive · threshold explorer</div><h3 style="font-size:26px;margin:6px 0 4px">Alert when forecast AQI reaches <span class="tv gt" id="tv"></span></h3><p style="color:var(--mu);font-size:14px">Lower the trigger and you catch more dangerous days — at the price of more false alarms. Official "Poor" starts at 201; the project picked 184 on 2023 validation data.</p>
+<input type="range" id="sl" min="100" max="300" value="184"><div class="tabs" style="margin:6px 0 0"><button class="tb" data-v="201">Official Poor · 201</button><button class="tb on" data-v="184">Project pick · 184</button><button class="tb" data-v="150">Very cautious · 150</button></div>
+<div class="rg" id="rg"></div><p class="cav" id="ac"></p></div></section>
+
+<section id="pipeline"><div class="ey">Under the hood</div><h2>137 million rows. <span class="gt">16 seconds.</span></h2><p class="ld">Everything runs on standard PySpark: year-partitioned Parquet, window functions and Structured Streaming — the same code that scales from a laptop to a cluster.</p>
+<div class="g2"><div class="card"><h3 style="font-size:17px">Cleaning funnel</h3><div id="fn" style="margin-top:12px"></div></div>
+<div class="card"><h3 style="font-size:17px">Full AQI workload, 137 M rows</h3><p style="color:var(--mu);font-size:13px;margin:4px 0 8px">Seconds by CPU cores · <b style="color:var(--tx)" id="sp"></b> speed-up on 8 cores</p><div id="bn"></div>
+<div class="st" style="margin-top:18px"><div><b id="sr"></b><span>rows/s streamed</span></div><div><b id="ss"></b><span>stations replayed</span></div><div><b id="sb"></b><span>micro-batches</span></div></div><p class="cav">Single-laptop benchmark (8 logical cores), not a cloud-cluster result.</p></div></div></section>
+
+<section id="caveats"><div class="ey">Radical honesty</div><h2>What this does <span class="gt">not</span> claim.</h2><p class="ld">Good analytics shows its limits. These caveats travel with every number above.</p>
+<div class="cc"><div class="card"><h4>Estimates ≠ measurements</h4><p>2026 values are calibrated CAMS model output, never regulatory CPCB AQI.</p></div><div class="card"><h4>Association ≠ causation</h4><p>Lockdown and Diwali comparisons are descriptive; weather and transport also matter.</p></div><div class="card"><h4>City mean ≠ exposure</h4><p>City AQI averages reporting stations; it is not population-weighted, and siting is uneven.</p></div><div class="card"><h4>Alert trade-off</h4><p>Threshold 184 buys 90% recall with a 33% false-alarm ratio. Stage labels are illustrative, not official CAQM notices.</p></div></div></section>
+<footer><b>AirWatch India</b> · Scalable Air-Quality Monitoring and Early Warning for Urban India using PySpark · SK Riyan, BCA Data Science, School of Engineering, Chanakya University · Course: Big Data Systems (DAT401)<br>Data: Central Pollution Control Board (CAAQM) · XKDR Forum (CC BY 4.0) · Vonter india-cpcb-aqi (ODbL) · Open-Meteo / ECMWF ERA5 · Copernicus CAMS</footer>
+<script src="data/data.js"></script>
+<script>
+const A=AQ,F=A.facts,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],NS='http://www.w3.org/2000/svg';
+const CAT=[[50,'Good','#22c55e'],[100,'Satisfactory','#84cc16'],[200,'Moderate','#facc15'],[300,'Poor','#fb923c'],[400,'Very Poor','#ef4444'],[500,'Severe','#9f1239']],cat=v=>CAT.find(c=>v<=c[0])||CAT[5];
+const f0=n=>Math.round(n).toLocaleString('en-US'),f1=n=>(Math.round(n*10)/10).toFixed(1),sg=n=>(n<0?'−':'+')+f1(Math.abs(n))+'%';
+const H=(h,p,c)=>{const e=document.createElement(p||'div');if(c)e.className=c;e.innerHTML=h;return e};
+const tabs=(host,items,cb,def)=>{host.innerHTML='';items.forEach((t,i)=>{const b=H(t,'button','tb'+(i==(def||0)?' on':''));b.onclick=()=>{host.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));b.classList.add('on');cb(i)};host.append(b)});cb(def||0)};
+// KPIs
+[[F.readings/1e6,1,'M','Clean readings','CPCB hourly, 2015–2025'],[F.stations,0,'','Monitoring stations','across the CAAQM network'],[F.cities,0,'','Cities','covered nationwide'],[F.states,0,'','States & UTs','from Kashmir to Kerala'],[F.within1,1,'%','AQI validation','station-days within one category of CPCB'],[F.rmse,1,'','1-day forecast RMSE','AQI points, held-out 2024–25'],[F.hit,1,'%','Early-warning hit rate','Poor-or-worse days caught a day ahead']].forEach(k=>$('#kp').append(H(`<div class="n" data-n="${k[0]}" data-d="${k[1]}" data-s="${k[2]}">0</div><b>${k[3]}</b><small>${k[4]}</small>`,'div','card rvl')));
+const cu=e=>{const n=+e.dataset.n,d=+e.dataset.d,s=e.dataset.s||'',t0=performance.now();(function s_(t){const p=Math.min(1,(t-t0)/1800),v=n*(1-Math.pow(1-p,4));e.textContent=(d?v.toFixed(d):f0(v))+s;if(p<1)requestAnimationFrame(s_)})(t0)};
+// Bulletin
+tabs($('#dt'),A.bulletin.days.map(d=>d+' 2026'),i=>{const rows=A.bulletin.rows.map(r=>[r[0],r[i+1]]).sort((a,b)=>b[1]-a[1]);$('#tiles').innerHTML='';rows.forEach((r,j)=>{const c=cat(r[1]);const t=H(`<div class="c">${c[1]}</div><div style="font-weight:600">${r[0]}</div><div class="v">${f0(r[1])}</div><div style="font-size:11px;color:var(--mu)">estimated AQI</div>`,'div','tile'+(j==0?' top':''));t.style.setProperty('--c',c[2]);$('#tiles').append(t)})},3);
+// Map
+(()=>{const cv=$("#mapc"),x=cv.getContext('2d'),W=cv.width,P=A.stations,col=p=>p<=30?'#22c55e':p<=60?'#84cc16':p<=90?'#facc15':p<=120?'#fb923c':'#ef4444',pt=s=>[(s[1]-67.5)/30.5*W*.98+W*.01,(37.5-s[0])/29.5*W*.98+W*.01];
+x.globalCompositeOperation='lighter';[...P].sort((a,b)=>a[2]-b[2]).forEach(s=>{const[p,q]=pt(s),r=8+Math.min(s[2],140)/10,g=x.createRadialGradient(p,q,0,p,q,r);g.addColorStop(0,col(s[2])+'88');g.addColorStop(.4,col(s[2])+'30');g.addColorStop(1,col(s[2])+'00');x.fillStyle=g;x.beginPath();x.arc(p,q,r,0,7);x.fill()});
+x.globalCompositeOperation='source-over';P.forEach(s=>{const[p,q]=pt(s);x.fillStyle=col(s[2]);x.beginPath();x.arc(p,q,2.4,0,7);x.fill()});
+x.fillStyle='#8a96ad';x.font='20px sans-serif';x.fillText('Indo-Gangetic Plain',W*.30,W*.20);
+$('#mlg').innerHTML=[['≤30','#22c55e'],['31–60','#84cc16'],['61–90','#facc15'],['91–120','#fb923c'],['>120','#ef4444']].map(a=>`<span><i style="background:${a[1]}"></i>${a[0]} µg/m³</span>`).join('')})();
+$('#s1').textContent=F.above40;$('#s2').textContent=F.map_n;
+const mx=Math.max(...A.hot.map(h=>h[1]));A.hot.forEach(h=>$('#hot').append(H(`<div>${h[0]}</div><div class="tr"><i data-w="${h[1]/mx*100}" style="--c:${cat(h[2])[2]}"></i></div><div>+${h[1]}</div>`,'div','row')));
+// Heatmap
+(()=>{const h=$('#hm'),M='JFMAMJJASOND';h.append(H('','div','h'));[...M].forEach(m=>h.append(H(m,'div','h')));A.clim.cities.forEach((c,i)=>{h.append(H(c,'div','cl'));A.clim.vals[i].forEach(v=>{const d=H(f0(v));d.style.background=cat(v)[2];d.title=c+': AQI '+f0(v);h.append(d)})});
+$('#hlg').innerHTML=CAT.slice(0,5).map(c=>`<span><i style="background:${c[2]}"></i>${c[1]}</span>`).join('')})();
+// SVG helpers
+const svgE=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||{}).append&&p.append(e);return e};
+function chart(sv,series,o){sv.innerHTML='';const[w,h]=o.vb,m={l:42,r:14,t:12,b:26},X=v=>m.l+(v-o.x0)/(o.x1-o.x0)*(w-m.l-m.r),Y=v=>h-m.b-v/o.ym*(h-m.t-m.b);
+for(let i=0;i<=4;i++){const v=o.ym/4*i;svgE('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:'rgba(255,255,255,.07)'},sv);svgE('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end'},sv).textContent=Math.round(v)}
+o.xt.forEach(t=>svgE('text',{x:X(t),y:h-8,'text-anchor':'middle'},sv).textContent=t);
+if(o.vl!=null){svgE('line',{x1:X(o.vl),x2:X(o.vl),y1:m.t,y2:h-m.b,stroke:'#facc15','stroke-dasharray':'4 4'},sv);svgE('text',{x:X(o.vl)+6,y:m.t+10,style:'fill:#facc15'},sv).textContent=o.vt}
+series.forEach(s=>{let d='',pen=0;s.p.forEach(q=>{if(q[1]==null){pen=0;return}d+=(pen?'L':'M')+X(q[0]).toFixed(1)+' '+Y(q[1]).toFixed(1);pen=1});svgE('path',{d,class:'ln',pathLength:1,stroke:s.c,style:s.w?'stroke-width:'+s.w:''},sv)})}
+// Trend
+const TC={Delhi:'#ef4444',Lucknow:'#fb923c',Patna:'#facc15',Kolkata:'#a78bfa',Ahmedabad:'#38bdf8',Hyderabad:'#2dd4bf',Chennai:'#f472b6',Bengaluru:'#22c55e'},on=new Set(Object.keys(TC));
+const drT=()=>chart($('#tl'),A.trend.cities.filter(c=>on.has(c.c)).map(c=>({c:TC[c.c],w:c.c=='Delhi'?4:2,p:c.v.map((v,i)=>[2015+i,v])})),{vb:[640,290],x0:2015,x1:2025,ym:140,xt:[2015,2017,2019,2021,2023,2025]});
+A.trend.cities.forEach(c=>{const e=H(`<i style="--c:${TC[c.c]}"></i>${c.c}`,'span','chip');e.onclick=()=>{on.has(c.c)?on.delete(c.c):on.add(c.c);e.classList.toggle('off');drT()};$('#chips').append(e)});drT();
+$('#t1').textContent=sg(F.matched);$('#t1s').textContent='national PM2.5, 2019→2025, '+F.matched_n+' matched stations';$('#t2').textContent=sg(A.trend.cities.find(c=>c.c=='Delhi').pct);
+// Lockdown
+tabs($('#lt'),['PM2.5','NO₂'],i=>{const p=i?'NO2':'PM25',r=A.lock.filter(a=>a[1]==p).sort((a,b)=>a[2]-b[2]);$('#lk').innerHTML='';r.forEach(a=>$('#lk').append(H(`<div${a[0]=='All matched'?' style="font-weight:700;color:#fff"':''}>${a[0]} <small style="color:var(--mu)">(${a[3]})</small></div><div class="tr"><i data-w="${Math.abs(a[2])}" style="--c:${a[0]=='All matched'?'#facc15':'#38bdf8'}"></i></div><div>${sg(a[2])}</div>`,'div','row')));reveal()});
+// Diwali
+const dY=Object.keys(A.diwali).filter(y=>A.diwali[y].length>12);tabs($('#dwt'),dY,i=>chart($('#dw'),[{c:'#ef4444',w:3,p:A.diwali[dY[i]].sort((a,b)=>a[0]-b[0])}],{vb:[1000,280],x0:-8,x1:Math.max(...A.diwali[dY[i]].map(a=>a[0])),ym:Math.ceil(Math.max(...A.diwali[dY[i]].map(a=>a[1]))/100)*100,xt:[-6,-3,0,3,6,9],vl:0,vt:'Diwali'}),Math.min(dY.length-1,dY.indexOf('2023')));$('#dwp').textContent=sg(F.diwali);
+// Model
+(()=>{const g=(h,m)=>A.model.find(r=>r[0]==h&&r[1]==m)[2],mx=40;$('#vb').innerHTML=[1,2,3].map(h=>`<div><div style="display:flex;flex-direction:row;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%"><b>${f1(g(h,'Persistence (AQI today)'))}</b><i data-h="${g(h,'Persistence (AQI today)')/mx*100}" style="background:#64748b"></i></span><span style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%"><b>${f1(g(h,'GBT (full)'))}</b><i data-h="${g(h,'GBT (full)')/mx*100}" style="background:linear-gradient(#facc15,#fb923c)"></i></span></div>${h}-day ahead</div>`).join('');
+$('#m1').textContent=f1(F.rmse);$('#m2').textContent=f1(F.mae);$('#m3').textContent=F.r2.toFixed(3)})();
+const FL={'today: precipitation_sum':'Rainfall (today)','today: wd_sin':'Wind direction (today)'};A.fi.forEach((a,i)=>$('#fi').append(H(`<div>${FL[a[0]]||a[0]}</div><div class="tr"><i data-w="${a[1]/A.fi[0][1]*100}" style="--c:${i?'#38bdf8':'#facc15'}"></i></div><div>${a[1]}%</div>`,'div','row')));
+// Explorer
+const RG=[['Poor days caught','#22c55e'],['New episodes caught','#38bdf8'],['False-alarm share','#fb923c']],C2=2*Math.PI*58;
+$('#rg').innerHTML=RG.map(r=>`<div><div class="rv"><svg viewBox="0 0 150 150"><circle class="bg" cx="75" cy="75" r="58"/><circle class="fg" cx="75" cy="75" r="58" stroke="${r[1]}" stroke-dasharray="${C2}" stroke-dashoffset="${C2}"/></svg><b></b></div><span>${r[0]}</span></div>`).join('');
+const ex=t=>{const r=A.thr[t-100];$('#tv').textContent=t;$('#sl').value=t;$$('#rg .fg').forEach((e,i)=>e.style.strokeDashoffset=C2*(1-r[i+1]/100));$$('#rg b').forEach((e,i)=>e.textContent=f1(r[i+1])+'%');
+$('#ac').innerHTML=`At forecast ≥ ${t}, the system would raise <b>${f0(r[4])}</b> alerts over ${f0(A.thr_n[2])} held-out city-days, catching ${f1(r[1])}% of the ${A.thr_n[0]} Poor-or-worse days and ${f1(r[2])}% of the ${A.thr_n[1]} episode onsets (first bad day after a cleaner one).`;$$('.big .tb').forEach(b=>b.classList.toggle('on',+b.dataset.v==t))};
+$('#sl').oninput=e=>ex(+e.target.value);$$('.big .tb').forEach(b=>b.onclick=()=>ex(+b.dataset.v));ex(184);
+// Pipeline
+(()=>{const mx=A.funnel[0][1];A.funnel.forEach((f,i)=>$('#fn').append(H(`<div style="grid-column:1/-1;font-size:13px;color:#c6cfe0;margin-bottom:-4px">${f[0]}</div><div class="tr" style="grid-column:1/3"><i data-w="${f[1]/mx*100}" style="--c:${i==3?'linear-gradient(90deg,#22c55e,#facc15)':'#475569'}"></i></div><div style="font-weight:700">${(f[1]/1e6).toFixed(1)} M</div>`,'div','row'))); $('#fn').append(H(`<b style="color:var(--o)">${f0(A.flat)}</b> stuck-sensor rows removed — no imputation of measured values.`,'p','cav'));
+A.bench.forEach(b=>$('#bn').append(H(`<div>${b[0]} core${b[0]>1?'s':''}</div><div class="tr"><i data-w="${b[1]/A.bench[0][1]*100}" style="--c:${b[0]==8?'linear-gradient(90deg,#22c55e,#facc15)':'#475569'}"></i></div><div>${b[1]} s</div>`,'div','row')));
+$('#sp').textContent=F.speedup+'×';$('#sr').textContent=f0(F.stream.rows_per_second);$('#ss').textContent=F.stream.stations;$('#sb').textContent=F.stream.micro_batches})();
+// Reveal + animate-on-view
+function reveal(){if(!io)return;$$('[data-w]').forEach(e=>io.observe(e))}
+var io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);if(t.dataset.w!=null)t.style.width=t.dataset.w+'%';if(t.dataset.h!=null)t.style.height=t.dataset.h+'%';if(t.dataset.n!=null)cu(t);t.classList.add('in')}),{threshold:.2});
+$$('.rvl,[data-n],[data-w],[data-h],section>.ld,.card').forEach(e=>{if(!e.classList.contains('rvl')&&e.matches('.card:not(.kp .card)'))e.classList.add('rvl');io.observe(e)});$$('.kp .n').forEach(e=>io.observe(e));
+// Hero particles
+(()=>{const c=$('#fx'),x=c.getContext('2d');let w,h,P=[];const rs=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight};rs();onresize=rs;const cl=['#22c55e','#84cc16','#facc15','#fb923c','#ef4444'];
+for(let i=0;i<70;i++)P.push({x:Math.random()*1600,y:Math.random()*900,r:30+Math.random()*110,vx:.12+Math.random()*.35,vy:(Math.random()-.5)*.15,c:cl[(Math.random()*5)|0],a:.05+Math.random()*.09});
+(function f(){x.clearRect(0,0,w,h);x.globalCompositeOperation='lighter';P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x-p.r>w)p.x=-p.r;const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,p.c+Math.round(p.a*255).toString(16).padStart(2,'0'));g.addColorStop(1,p.c+'00');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(f)})()})();
+</script></body></html>
